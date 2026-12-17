@@ -1,4 +1,4 @@
-# GitHub Workflow Claude
+# GitHub Workflow Claude.
 
 GitHub API automation tool powered by Claude.
 
